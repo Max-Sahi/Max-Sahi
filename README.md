@@ -1,10 +1,10 @@
 # Hi, I'm Max Sahi 👋
 
 ## About Me
-I'm a biologist transitioning into bioinformatics and genomics. I love using code to uncover insights from biological data. My background in research (B.S. Biology, 4.0 GPA) and hands-on lab experience gives me a unique perspective on computational biology problems.
+I'm a biologist transitioning into bioinformatics and genomics. I love learning, and I'm always tryiing to learn new skills. My background in research (B.S. Biology, 4.0 GPA) and hands-on lab experience gives me a unique perspective on computational biology problems.
 
 ## 🔬 What I'm Working On
-- 🧬 **Genomic Data Science Specialization** (Johns Hopkins/Coursera)
+- 🧬 **Genomic Data Science Specialization** (Wellcome Connecting Science/FutureLearn)
 - 🐍 **Python for Bioinformatics** (Harvard's CS50P + freeCodeCamp)
 - 📊 **Hands-on genomics** with Galaxy and public datasets
 
@@ -15,7 +15,7 @@ I'm a biologist transitioning into bioinformatics and genomics. I love using cod
 - **Lab:** BSL-2/ABSL-2, sterile technique, mouse handling
 
 ## 📌 Featured Projects
-*(You'll pin your best repos here – we'll get to this!)*
+*(None yet - but soon!)*
 
 ## 🌱 Currently Learning
 - Python for data analysis
@@ -23,5 +23,5 @@ I'm a biologist transitioning into bioinformatics and genomics. I love using cod
 - Reproducible research practices
 
 ## 📫 Let's Connect!
-- LinkedIn: [your-linkedin-url]
+- LinkedIn: www.linkedin.com/in/max-sahi-30a650173
 - GitHub: You're already here!
